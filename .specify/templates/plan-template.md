@@ -31,7 +31,29 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+**Code Quality Standards Check:**
+- [ ] Linting and formatting tools configured
+- [ ] Static analysis integration planned
+- [ ] Code review process defined
+- [ ] Documentation standards established
+
+**Test-First Development Check:**
+- [ ] Testing framework selected and configured
+- [ ] TDD workflow defined (Red-Green-Refactor)
+- [ ] Target coverage threshold ≥85% planned
+- [ ] Integration testing strategy for device communication defined
+
+**User Experience Consistency Check:**
+- [ ] UI/UX patterns and guidelines documented
+- [ ] Response time requirements specified (<200ms individual, <500ms group)
+- [ ] Error handling and user feedback strategy defined
+- [ ] Accessibility requirements (WCAG 2.1 AA) planned
+
+**Performance Requirements Check:**
+- [ ] Performance benchmarks and thresholds defined
+- [ ] Memory usage limits specified (<50MB per device)
+- [ ] Network timeout and degradation handling planned
+- [ ] Battery optimization strategy documented
 
 ## Project Structure
 
